@@ -1,0 +1,11 @@
+App(
+    appid="ble_radar",
+    name="BLE Radar+",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="ble_radar_app",
+    stack_size=2 * 1024,
+    fap_category="Tools",
+    fap_version="0.1",
+    fap_icon="template.png",
+    fap_icon_assets="images",
+)
